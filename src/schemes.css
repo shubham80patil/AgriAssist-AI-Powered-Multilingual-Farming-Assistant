@@ -1,0 +1,100 @@
+.scheme-heading {
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.scheme-heading h2,
+.scheme-status span,
+.scheme-question strong,
+.schemes a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
+}
+.scheme-heading p,
+.scheme-local > p {
+  margin-top: 8px;
+}
+.scheme-status {
+  color: var(--green);
+  margin: 0 0 18px;
+  font-size: 14px;
+  min-height: 24px;
+}
+.scheme-status .text {
+  flex-shrink: 0;
+}
+.scheme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 18px;
+}
+.scheme-card {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.scheme-card h3 {
+  margin-top: 3px;
+}
+.state-badge {
+  color: #99621e;
+  background: #fff3d9;
+}
+.schemes article p {
+  color: #485e53;
+}
+.scheme-question {
+  line-height: 1.5;
+  font-size: 14px;
+  background: #f2f8f2;
+  border-radius: 10px;
+  padding: 12px 15px;
+}
+.scheme-question strong {
+  margin-bottom: 4px;
+}
+.schemes a {
+  width: fit-content;
+  font-size: 14px;
+  text-decoration: none;
+}
+.schemes a:hover {
+  text-decoration: underline;
+}
+.scheme-card a {
+  margin-top: auto;
+}
+.scheme-local,
+.scheme-directory {
+  margin-top: 30px;
+}
+.scheme-local .panel {
+  margin-top: 16px;
+  padding-inline: 22px;
+}
+.scheme-local article {
+  padding-block: 19px;
+}
+.scheme-local article + article {
+  border-top: 1px solid var(--line);
+}
+.scheme-local h3 {
+  margin-bottom: 7px;
+  font-size: 17px;
+}
+@media (max-width: 545px) {
+  .workspace:has(.schemes) .date {
+    display: none;
+  }
+  .scheme-heading h2 {
+    font-size: 20px;
+  }
+  .scheme-card {
+    padding: 17px;
+  }
+  .scheme-heading .outline {
+    height: 38px;
+  }
+}

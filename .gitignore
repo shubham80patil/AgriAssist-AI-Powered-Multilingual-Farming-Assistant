@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+node_modules/
+dist/
+*.sqlite*
+models/*
+.venv/
+*.log
+tmp/
+output/
+# Personal project summary
+/AgriAssist – AI-Powered Multilingua.txt
+# The team maintains the full knowledge base in a separate repository.
+# Keep only the runtime dataset in the application repository.
+/Knowledge Base/*
+!/Knowledge Base/data/
+/Knowledge Base/data/*
+!/Knowledge Base/data/processed/
+/Knowledge Base/data/processed/*
+!/Knowledge Base/data/processed/paddy_knowledge_base.json

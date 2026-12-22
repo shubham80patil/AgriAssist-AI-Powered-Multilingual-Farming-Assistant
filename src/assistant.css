@@ -1,0 +1,508 @@
+.chat {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+.chat > header {
+  flex-shrink: 0;
+}
+.conversation {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: #fcfdfa;
+}
+.chatbar,
+.thread > div,
+.composer {
+  margin: 0 auto;
+  width: min(92%, 850px);
+}
+.chatbar {
+  padding: 14px 0;
+}
+.chatbar .check {
+  margin-left: auto;
+}
+.thread {
+  flex: 1;
+  overflow: auto;
+  scrollbar-gutter: stable both-edges;
+}
+.thread > div {
+  padding: 15px 0;
+}
+.intro {
+  margin: clamp(10px, 7vh, 105px) auto 0;
+  max-width: 530px;
+  text-align: center;
+}
+.intro .badge {
+  margin: auto;
+  width: 58px;
+  height: 58px;
+  border-radius: 19px;
+}
+.intro h1 {
+  margin: 20px auto 8px;
+  font-size: clamp(25px, 2.6vw, 35px);
+}
+.intro p {
+  margin-bottom: 28px;
+}
+.intro button {
+  display: flex;
+  width: 100%;
+  margin: 11px auto;
+  padding: 15px;
+  height: auto;
+  white-space: normal;
+  text-align: left;
+  gap: 15px;
+  justify-content: flex-start;
+  font-size: 15px;
+  font-weight: 500;
+}
+.intro button svg:last-child {
+  margin-left: auto;
+}
+.bubble {
+  padding: 13px 18px;
+  border-radius: 19px 19px 3px 19px;
+  background: #e4f2e6;
+  max-width: 85%;
+  width: fit-content;
+  margin: 10px 0 24px auto;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+.reply {
+  margin-bottom: 34px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+.reply p {
+  margin: 12px 0;
+  color: #263d34;
+  line-height: 1.7;
+}
+.reply li {
+  margin: 7px 0;
+}
+.reply ul,
+.reply ol {
+  padding-left: 22px;
+}
+.reply .art {
+  float: right;
+  width: 105px;
+  margin: 14px;
+}
+details {
+  clear: both;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
+  font-weight: 650;
+}
+details[open] summary svg:last-child {
+  transform: rotate(90deg);
+}
+.explain {
+  background: #f1f6ef;
+  border-radius: 10px;
+  padding: 6px 18px;
+  margin-top: 10px;
+}
+.source {
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 8px;
+}
+.composer {
+  padding: 9px 0 18px;
+}
+.composer small {
+  display: block;
+  font-size: 12px;
+  text-align: center;
+}
+.composer .input {
+  padding: 12px 14px;
+  margin: 7px 0 9px;
+  border-radius: 17px;
+  box-shadow: 0 3px 12px #1c49200b;
+  gap: 15px;
+}
+.composer textarea {
+  resize: none;
+}
+.composer .primary {
+  padding: 0;
+  width: 42px;
+  height: 42px;
+}
+.composer .input svg {
+  width: 21px;
+  height: 21px;
+}
+.composer .input:focus-within {
+  box-shadow: 0 0 0 3px #247e4d16;
+}
+@media (min-width: 761px) {
+  .banner {
+    background-position:
+      center,
+      right 48%;
+    background-size:
+      auto,
+      67% auto;
+  }
+}
+@media (min-width: 761px) and (max-height: 750px) {
+  .login {
+    padding-top: 24px;
+    padding-bottom: 22px;
+  }
+  .login form {
+    padding: 22px 0 0;
+  }
+  .login .primary,
+  .login .outline,
+  .login .input {
+    height: 46px;
+  }
+  .login label:not(.lang),
+  .login label.check {
+    margin-bottom: 15px;
+  }
+  .login p {
+    margin: 5px 0 19px;
+  }
+  .divider {
+    margin: 13px 0;
+  }
+  .switch {
+    margin-top: 16px;
+  }
+  .intro {
+    margin-top: 0;
+  }
+  .intro button {
+    margin: 7px 0;
+    padding: 11px;
+  }
+  .intro .badge {
+    display: none;
+  }
+  .intro h1 {
+    margin: 0 0 5px;
+    font-size: 25px;
+  }
+  .intro p {
+    margin-bottom: 14px;
+  }
+  .chat > header {
+    height: 58px;
+  }
+  .chatbar,
+  .composer {
+    padding: 6px 0;
+  }
+  .composer .input {
+    padding: 6px 12px;
+  }
+  aside {
+    padding-top: 16px;
+    gap: 22px;
+  }
+  nav {
+    gap: 3px;
+  }
+  nav button,
+  .signout {
+    height: 39px;
+  }
+  .account {
+    padding-top: 6px;
+  }
+}
+@media (max-width: 1150px) {
+  .layout {
+    --side: 215px;
+  }
+  nav button {
+    padding-inline: 8px 4px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  .stats .row {
+    padding: 0 7%;
+  }
+  .crop {
+    padding: 15px;
+  }
+  .crop .row {
+    gap: 8px;
+  }
+  .art {
+    width: 50px;
+  }
+  .cards {
+    gap: 12px;
+  }
+  .stats h3 {
+    font-size: 17px;
+  }
+  .banner {
+    background-position:
+      0 0,
+      right 49%;
+    background-size:
+      auto,
+      74% auto;
+  }
+}
+@media (max-width: 980px) {
+  .layout {
+    --side: 0px;
+  }
+  .mobile {
+    display: flex;
+  }
+  aside {
+    display: none;
+    width: 257px;
+  }
+  aside.open {
+    display: flex;
+  }
+  .shade {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+  }
+  .workspace > header {
+    height: 65px;
+    padding: 0 3%;
+  }
+  .workspace header h2 {
+    font-size: 20px;
+  }
+  .auth {
+    grid-template-columns: 44% 56%;
+  }
+  .scenery {
+    background-position: 39% center;
+  }
+  .scenery h2 {
+    font-size: 3.6vw;
+    top: 10%;
+  }
+  .login {
+    padding: 30px 7% 50px;
+  }
+}
+@media (max-width: 760px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 0;
+  }
+  .stats .row:nth-child(2) {
+    border: none;
+  }
+  .banner {
+    background-size:
+      auto,
+      auto 163%;
+    background-position:
+      center,
+      85% 60%;
+    padding: 23px;
+  }
+  .banner p {
+    max-width: 60%;
+  }
+  .auth {
+    display: flex;
+    flex-direction: column;
+  }
+  .scenery {
+    height: clamp(135px, 24dvh, 235px);
+    background-position: center 50%;
+    order: 0;
+  }
+  .scenery h2 {
+    display: none;
+  }
+  .login {
+    padding: 24px 7% 36px;
+  }
+  .login form {
+    padding-top: 30px;
+  }
+  .login header {
+    width: min(100%, 420px);
+    margin: auto;
+  }
+  .login p {
+    margin: 7px 0 20px;
+  }
+  .login .input,
+  .login .primary,
+  .login .outline {
+    height: 48px;
+  }
+  .login label:not(.lang) {
+    margin-bottom: 16px;
+  }
+  .divider {
+    margin: 17px 0;
+  }
+  .switch {
+    margin-top: 22px;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 7px;
+  }
+  .brand img {
+    width: 35px;
+  }
+  .lang {
+    font-size: 13px;
+    padding: 8px 11px;
+    gap: 6px;
+  }
+  .entry {
+    padding: 13px;
+    gap: 10px;
+  }
+  .entry > svg {
+    display: none;
+  }
+  .entry strong {
+    font-size: 14px;
+  }
+  .chatbar {
+    gap: 6px;
+  }
+  .chatbar .check {
+    font-size: 12px;
+  }
+  .profile {
+    padding: 17px;
+  }
+  .chatbar .icon {
+    padding: 6px;
+  }
+}
+@media (max-width: 545px) {
+  .date {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .date svg {
+    display: none;
+  }
+  .cards,
+  .grid,
+  .profile dl {
+    grid-template-columns: 1fr;
+  }
+  .profile dl {
+    gap: 12px;
+  }
+  .crop .row {
+    gap: 13px;
+  }
+  .art {
+    width: 56px;
+  }
+  .setup form,
+  dialog {
+    padding: 21px;
+  }
+  .setup h1 {
+    font-size: 26px;
+  }
+  .entry .badge,
+  .stats .badge {
+    width: 35px;
+    height: 35px;
+  }
+  .stats {
+    gap: 16px 0;
+    padding: 17px 0;
+  }
+  .stats .row {
+    padding: 0 9%;
+    gap: 9px;
+  }
+  .stats h3 {
+    font-size: 16px;
+  }
+  .content {
+    margin-top: 16px;
+  }
+  .section {
+    margin-top: 24px;
+  }
+  .banner {
+    background:
+      linear-gradient(90deg, #fff0cfff 0%, #fff0cfe6 32%, #ffedc218 85%),
+      url("/farm.png") 6% 55% / auto 143%;
+    padding: 18px;
+  }
+  .banner h1 {
+    font-size: 26px;
+  }
+  .banner p {
+    font-size: 14px;
+  }
+  .banner button {
+    font-size: 13px;
+    padding: 0 11px;
+  }
+  .toolbar .primary,
+  .profile .outline {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+  .toolbar select {
+    max-width: 47%;
+  }
+  .reply {
+    font-size: 15px;
+  }
+  .reply .art {
+    width: 73px;
+  }
+  .chatbar .check {
+    gap: 4px;
+  }
+  .intro {
+    margin-top: 0;
+  }
+  .chatbar .lang {
+    padding: 7px;
+  }
+  .chatbar .lang svg:first-child {
+    display: none;
+  }
+  .composer small {
+    font-size: 11px;
+  }
+}
